@@ -1,12 +1,12 @@
 ## Summary
 
-<!-- Brief description of what this PR does. 1-3 bullet points. -->
+<!-- Brief description of PR. 1-3 bullets. -->
 
 - 
 
 ## Changes
 
-<!-- What was changed and how. List specific modifications. -->
+<!-- What changed and how. List specific modifications. -->
 
 - 
 
@@ -16,11 +16,11 @@
 
 | Before | After |
 |:---:|:---:|
-|  |  |
+| | |
 
 ## Testing
 
-<!-- How to verify this PR works correctly. Delete if not applicable. -->
+<!-- How to verify this PR works. Delete if not applicable. -->
 
 ```bash
 bun run typecheck
